@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Roblox Mod Menu 2025 – Vaultz4Scripts</title>
+  <style>
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: url('https://images.rbxcdn.com/782b7fc18a24ee997efd9a7f02fa4bf9-bg_08072019.jpg') center center / cover no-repeat fixed;
+      color: #fff;
+      min-height: 100vh;
+      scroll-behavior: smooth;
+    }
+    header {
+      background: rgba(0,0,0,0.8);
+      padding: 20px 0;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.7);
+    }
+    header .logo {
+      font-size: 2.5em;
+      font-weight: bold;
+      background: linear-gradient(to right, #00fff7, #00a2ff);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      text-shadow: 1px 1px 4px rgba(0,0,0,0.8);
+      letter-spacing: 1px;
+    }
+    nav {
+      margin-top: 10px;
+    }
+    nav a {
+      color: #00a2ff;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: color 0.3s;
+    }
+    nav a:hover {
+      color: #00fff7;
+    }
+    .hero {
+      text-align: center;
+      padding: 80px 20px 60px;
+      background: rgba(0,0,0,0.6);
+      min-height: 80vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+    .hero h1 {
+      font-size: 3em;
+      color: #ffc400;
+      margin-bottom: 20px;
+      text-shadow: 0 0 10px #ffa500;
+    }
+    .stars {
+      margin: 20px auto 30px;
+      width: 90px;
+      height: 90px;
+      position: relative;
+    }
+    .star {
+      position: absolute;
+      color: #ffd700;
+      font-size: 24px;
+      filter: drop-shadow(0 0 3px #fff);
+      animation: twinkle 2s infinite alternate;
+    }
+    .star:nth-child(1) { top: 10px; left: 10px; animation-delay: 0s; }
+    .star:nth-child(2) { top: 30px; left: 50px; animation-delay: 0.5s; }
+    .star:nth-child(3) { top: 60px; left: 20px; animation-delay: 1s; }
+    .star:nth-child(4) { top: 50px; left: 65px; animation-delay: 1.5s; }
+    .star:nth-child(5) { top: 15px; left: 70px; animation-delay: 0.8s; }
+    @keyframes twinkle {
+      0% { opacity: 1; transform: scale(1); }
+      100% { opacity: 0.4; transform: scale(0.8); }
+    }
+    .hero p {
+      max-width: 600px;
+      margin: 0 auto 40px;
+      font-size: 1.3em;
+      color: #ddd;
+      text-shadow: 0 0 4px rgba(0,0,0,0.7);
+    }
+    .download-btn {
+      padding: 15px 40px;
+      font-size: 1.3em;
+      background-color: #ff3d00;
+      border: none;
+      border-radius: 8px;
+      color: #fff;
+      cursor: pointer;
+      transition: background-color 0.3s;
+      box-shadow: 0 4px 12px rgba(255, 61, 0, 0.7);
+      user-select: none;
+    }
+    .download-btn:hover {
+      background-color: #e02c00;
+      box-shadow: 0 6px 18px rgba(224, 44, 0, 0.9);
+    }
+    section {
+      max-width: 900px;
+      margin: 60px auto;
+      padding: 0 20px;
+      background: rgba(0,0,0,0.55);
+      border-radius: 12px;
+      box-shadow: 0 0 20px rgba(0,0,0,0.6);
+    }
+    section h2 {
+      font-size: 2em;
+      margin-bottom: 25px;
+      text-align: center;
+      color: #00fff7;
+      text-shadow: 0 0 5px #00a2ff;
+    }
+    .features {
+      display: flex;
+      justify-content: space-around;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+    .feature {
+      background: rgba(255,255,255,0.1);
+      padding: 20px;
+      border-radius: 10px;
+      flex: 1 1 250px;
+      box-shadow: 0 0 10px rgba(0,255,255,0.3);
+      text-align: center;
+      transition: background-color 0.3s;
+    }
+    .feature:hover {
+      background: rgba(0,255,255,0.15);
+    }
+    .feature-icon {
+      font-size: 50px;
+      color: #00fff7;
+      margin-bottom: 15px;
+      text-shadow: 0 0 8px #00a2ff;
+    }
+    .feature p {
+      font-size: 1.1em;
+      color: #ddd;
+    }
+    .how-it-works ol {
+      font-size: 1.1em;
+      color: #ccc;
+      max-width: 600px;
+      margin: 0 auto 30px;
+      padding-left: 20px;
+    }
+    .faq {
+      max-width: 700px;
+      margin: 0 auto 40px;
+    }
+    .faq-item {
+      margin-bottom: 20px;
+    }
+    .faq-item summary {
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 1.1em;
+      color: #00fff7;
+      text-shadow: 0 0 5px #00a2ff;
+    }
+    .faq-item p {
+      margin-top: 8px;
+      color: #ddd;
+      font-size: 1em;
+    }
+    footer {
+      background: rgba(0,0,0,0.8);
+      padding: 25px 20px;
+      text-align: center;
+      font-size: 0.9em;
+      color: #aaa;
+      margin-top: 80px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">Vaultz4Scripts</div>
+    <nav>
+      <a href="#features">Features</a>
+      <a href="#how-it-works">How It Works</a>
+      <a href="#faq">FAQ</a>
+      <a href="#download">Download</a>
+    </nav>
+  </header>
+
+  <div class="hero" id="home">
+    <h1>Roblox Mod Menu 2025</h1>
+
+    <div class="stars" aria-label="Star decoration" role="img">
+      <div class="star">★</div>
+      <div class="star">★</div>
+      <div class="star">★</div>
+      <div class="star">★</div>
+      <div class="star">★</div>
+    </div>
+
+    <p>Get access to the ultimate Roblox Mod Menu for 2025! Works on Android & PC. Unlock premium features now – 100% safe and secure.</p>
+    <button class="download-btn" onclick="openLocker()">Download Mod Menu</button>
+  </div>
+
+  <section id="features">
+    <h2>Features</h2>
+    <div class="features">
+      <div class="feature">
+        <div class="feature-icon">🛡️</div>
+        <p>Anti-Ban Protection to keep your account safe while using the mod.</p>
+      </div>
+      <div class="feature">
+        <div class="feature-icon">⚡</div>
+        <p>Fast and smooth gameplay with optimized mod performance.</p>
+      </div>
+      <div class="feature">
+        <div class="feature-icon">🔓</div>
+        <p>Unlock exclusive items and skins not available in the official game.</p>
+      </div>
+      <div class="feature">
+        <div class="feature-icon">📱</div>
+        <p>Compatible with both Android and PC platforms seamlessly.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="how-it-works" class="how-it-works">
+    <h2>How It Works</h2>
+    <ol>
+      <li>Click the download button to start the secure mod menu download.</li>
+      <li>Install the mod on your device following the on-screen instructions.</li>
+      <li>Launch Roblox and enjoy all unlocked features and premium content.</li>
+      <li>Stay updated with our latest mod releases through Vaultz4Scripts.</li>
+    </ol>
+  </section>
+
+  <section id="faq">
+    <h2>Frequently Asked Questions</h2>
+    <div class="faq">
+      <details class="faq-item">
+        <summary>Is this mod menu safe to use?</summary>
+        <p>Yes! We implement anti-ban features to protect your account while using our mod.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Will this work on all Roblox versions?</summary>
+        <p>Our mod menu is regularly updated to support the latest Roblox versions on Android and PC.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Do I need to root or jailbreak my device?</summary>
+        <p>No, the mod works without rooting or jailbreaking any devices.</p>
+      </details>
+    </div>
+  </section>
+
+  <section id="download" style="text-align:center; margin-bottom: 80px;">
+    <button class="download-btn" onclick="openLocker()">Download Mod Menu Now</button>
+  </section>
+
+  <footer>
+    © 2025 Vaultz4Scripts. Not affiliated with Roblox Corporation.
+  </footer>
+
+  <!-- Locker Script -->
+  <script type="text/javascript">
+    var iFSmU_eFY_HgRBPc = {"it":4535260,"key":"d92a9"};
+  </script>
+  <script src="https://dlk457skl57zp.cloudfront.net/318c0dc.js"></script>
+  <script>
+    function openLocker() {
+      _ET(); // Triggers your content locker
+    }
+  </script>
+
+</body>
+</html>
